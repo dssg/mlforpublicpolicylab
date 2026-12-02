@@ -332,7 +332,7 @@ A model that performs well on historical data has not yet been shown to help an 
 ## Week 14 — Wrap-up and final presentations
 *Dec 1, 3, 4*
 
-**Tuesday:** Class wrap-up, final check-in, and presentation prep.
+**Tuesday:** Class wrap-up, final check-in, and presentation prep.[slides](Lectures/WrapUp.pptx)
 
 **Thursday: Final presentations.** Each group presents their applied ML project as described on the [project page](project.md#5-final-presentation).
 
@@ -340,7 +340,7 @@ A model that performs well on historical data has not yet been shown to help an 
 ---
 
 ## Finals week — final report due
-*Dec 9*
+*Dec 8*
 
 Incorporating the results of your project work throughout the semester as well as feedback from your final presentation, each group writes a [final project report](project.md#6-final-report).
 
