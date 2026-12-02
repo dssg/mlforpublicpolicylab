@@ -332,7 +332,7 @@ A model that performs well on historical data has not yet been shown to help an 
 ## Week 14 — Wrap-up and final presentations
 *Dec 1, 3, 4*
 
-**Tuesday:** Class wrap-up, final check-in, and presentation prep.[slides](Lectures/WrapUp.pptx)
+**Tuesday:** Class wrap-up, final check-in, and presentation prep.[slides](Lectures/Wrapup.pptx)
 
 **Thursday: Final presentations.** Each group presents their applied ML project as described on the [project page](project.md#5-final-presentation).
 
